@@ -1,0 +1,286 @@
+/* Global Styles */
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: linear-gradient(180deg, #086cd7, #12a0aa);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%; /* Memastikan elemen mengambil lebar penuh */
+    overflow: hidden; /* Menghilangkan scrollbar */
+}
+
+.container-tambah-barang {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 20px 30px;
+    max-width: 400px; /* Sesuaikan lebar */
+    width: 90%;
+    max-height: 90%; /* Agar tidak melebihi layar */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+/* Header Styling */
+header h2 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* Form Input */
+input, select {
+    width: 100%;
+    padding: 5px 5px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-bottom: 20px; /* Tambahkan jarak bawah */
+}
+
+input:focus, select:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+
+label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+    display: block; /* Pastikan label berada di baris sendiri */
+    text-align: left; /* Geser label ke kiri */
+    margin-left: 5px; /* Tambahkan jarak dari sisi kiri */
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between; /* Atur tombol dengan jarak seimbang */
+    align-items: center;
+    margin-top: 30px;
+    gap: 40px; /* Tambahkan jarak antar tombol */
+}
+
+/* Buttons */
+.btn-submit {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #399918; /* Warna background tombol */
+    color: #ffffff; /* Warna teks */
+    padding: 10px 20px; /* Ukuran padding */
+    font-size: 1rem; /* Ukuran font */
+    font-weight: bold; /* Tebal font */
+    border: 2px solid #007BFF; /* Border tombol */
+    border-radius: 8px; /* Sudut tombol melengkung */
+    transition: all 0.3s ease; /* Efek transisi */
+    text-align: center; /* Teks di tengah */
+    cursor: pointer; /* Ubah kursor menjadi pointer */
+    margin-top: -35px;
+}
+
+.btn-submit:hover {
+    background-color: #B8001F; /* Warna background saat hover */
+    color: #ffffff; /* Warna teks saat hover */
+    border-color: #F9E400; /* Warna border saat hover */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Bayangan saat hover */
+}
+
+.btn-submit:active {
+    transform: scale(0.95); /* Efek tekan */
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2); /* Bayangan saat aktif */
+}
+
+.btn-back {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #f8f9fa; /* Warna background tombol */
+    color: #333; /* Warna teks */
+    padding: 10px 20px; /* Ukuran padding */
+    font-size: 1rem; /* Ukuran font */
+    font-weight: bold; /* Tebal font */
+    border: 2px solid #007BFF; /* Border tombol */
+    border-radius: 8px; /* Sudut tombol melengkung */
+    transition: all 0.3s ease; /* Efek transisi */
+    text-align: center; /* Teks di tengah */
+    cursor: pointer; /* Ubah kursor menjadi pointer */
+    margin-top: -35px;
+}
+
+.btn-back:hover {
+    background-color: #007BFF; /* Warna background saat hover */
+    color: #fff; /* Warna teks saat hover */
+    border-color: #0056b3; /* Warna border saat hover */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Bayangan saat hover */
+}
+
+.btn-back:active {
+    transform: scale(0.95); /* Efek tekan */
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2); /* Bayangan saat aktif */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container-tambah-barang {
+        padding: 15px;
+    }
+    header h2 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Kontainer Utama */
+.container-edit {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    max-height: 90vh; /* Batasi tinggi untuk layar kecil */
+    overflow-y: hidden; /* Menghilangkan scrollbar vertikal */
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.header-edit {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.title-edit {
+    font-size: 22px;
+    color: #fff;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+    padding: 8px 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Form */
+.form-edit {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+/* Input Field */
+.input-edit {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease-in-out;
+}
+
+.input-edit:focus {
+    border-color: #F9E400;
+    outline: none;
+    box-shadow: 0 0 20px rgba(255, 234, 3, 0.9);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between; /* Atur tombol dengan jarak seimbang */
+    align-items: center;
+    margin-top: 30px;
+    gap: 10px; /* Tambahkan jarak antar tombol */
+}
+
+/* Tombol Umum */
+.btn-submit,
+.btn-back {
+    padding: 12px 30px; /* Ukuran tombol yang nyaman */
+    font-size: 16px;
+    font-weight: 600; /* Teks tebal */
+    text-align: center;
+    border-radius: 8px; /* Sudut tombol yang lembut */
+    cursor: pointer;
+    transition: all 0.3s ease-in-out; /* Efek animasi transisi */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Efek bayangan */
+    border: none; /* Hapus border default */
+}
+
+/* Tombol Tambah [+] */
+.btn-submit {
+    background: linear-gradient(90deg, #007bff, #0056b3); /* Gradien biru */
+    color: #fff; /* Teks putih */
+}
+
+.btn-submit:hover {
+    background: linear-gradient(90deg, #0056b3, #003f8f); /* Warna lebih gelap saat hover */
+    transform: scale(1.05); /* Sedikit perbesar saat hover */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15); /* Tambah bayangan saat hover */
+}
+
+.btn-submit:active {
+    transform: scale(1); /* Kembali ke ukuran normal saat ditekan */
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2); /* Bayangan lebih kecil */
+}
+
+/* Tombol Kembali */
+.btn-back {
+    background: #f8d7da; /* Warna merah muda */
+    color: #721c24; /* Teks merah tua */
+    border: 1px solid #f5c6cb; /* Border merah muda */
+}
+
+.btn-back:hover {
+    background: #f5c6cb; /* Warna lebih gelap saat hover */
+    color: #721c24;
+    transform: scale(1.05); /* Sedikit perbesar saat hover */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.1); /* Tambah bayangan saat hover */
+}
+
+.btn-back:active {
+    transform: scale(1); /* Kembali ke ukuran normal saat ditekan */
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15); /* Bayangan lebih kecil */
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .form-actions {
+        flex-direction: column; /* Susun tombol secara vertikal di layar kecil */
+        gap: 15px; /* Tambahkan jarak antar tombol */
+    }
+
+    .btn-submit,
+    .btn-back {
+        font-size: 14px; /* Ukuran font lebih kecil */
+        padding: 10px 20px; /* Ukuran tombol lebih kecil */
+    }
+}
+
+/* Media Query untuk Responsif */
+@media (max-width: 768px) {
+    .container-edit {
+        max-width: 90%;
+        padding: 15px;
+        max-height: none; /* Pastikan konten tidak terpotong */
+    }
+
+    .title-edit {
+        font-size: 20px;
+    }
+
+    .form-edit {
+        gap: 10px;
+    }
+
+    .input-edit {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
+
+

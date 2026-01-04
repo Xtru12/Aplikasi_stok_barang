@@ -1,0 +1,1088 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 100vh;
+}
+
+/* Header Styling */
+.header {
+    position: fixed; /* Tetap di atas */
+    top: 0;
+    left: 290px; /* Tidak menutupi sidebar */
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #26355D; /* Warna biru yang konsisten */
+    color: #fff;
+    padding: 10px 20px; /* Padding proporsional */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    height: 30px; /* Sedikit lebih rendah untuk proporsi */
+    border-bottom: 3px solid #FFDB00; /* Garis bawah yang elegan */
+}
+
+/* Selamat Datang di Header */
+.welcome h1 {
+    font-size: 22px; /* Ukuran font proporsional */
+    margin: 0;
+    font-weight: 600;
+}
+
+.welcome p {
+    font-size: 13px;
+    margin: 0;
+    color: #ffff;
+}
+
+/* Toggle button (hamburger icon) */
+.toggle-btn {
+  font-size: 30px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: none;
+}
+
+.dashboard-container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, #F637EC, #0e6ac6);
+    color: #ecf0f1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    z-index: 999;
+}
+
+/* Styling untuk elemen sidebar-title */
+.sidebar-title {
+    display: flex; /* Mengatur logo dan teks dalam satu baris */
+    align-items: center; /* Memastikan logo dan teks sejajar vertikal */
+    gap: 15px; /* Jarak antara logo dan teks */
+    font-family: Arial, sans-serif; /* Font default */
+    font-size: 1rem; /* Ukuran teks default */
+    color: #fff; /* Warna teks */
+    padding: 10px; /* Spasi dalam elemen */
+    border-radius: 8px; /* Membuat sudut melengkung */
+}
+
+/* Styling untuk logo */
+.sidebar-title .logo {
+    width: 50px; /* Ukuran logo */
+    height: 50px; /* Tinggi logo */
+    object-fit: contain; /* Menjaga proporsi logo */
+    display: block; /* Membuat logo tetap tampil sebagai elemen blok */
+}
+
+/* Styling untuk teks */
+.sidebar-title .title-text {
+    line-height: 1.5; /* Jarak antar baris teks */
+    font-weight: bold; /* Ketebalan teks */
+}
+
+
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 10px;
+}
+
+.sidebar-menu a {
+    text-decoration: none;
+    color: #ecf0f1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.sidebar-menu a:hover { 
+    background: #22177A;
+    transform: translateX(5px);
+}
+
+.arrow {
+    margin-left: auto;
+}
+
+/* Dropdown */
+.dropdown-menu {
+    list-style: none;
+    padding-left: 20px;
+    display: none;
+    flex-direction: column;
+}
+
+.dropdown.active .dropdown-menu {
+    display: flex;
+    animation: dropdown-fade 0.3s ease-in-out;
+}
+
+@keyframes dropdown-fade {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Logout */
+.logout-link {
+    text-decoration: none;        /* Hapus garis bawah */
+    color: #fff;                  /* Warna teks */
+    margin-top: auto;             /* Jarak dari elemen atas */
+    text-align: center;           /* Teks rata tengah */
+    padding: 12px 20px;           /* Padding yang lebih konsisten */
+    background: #FF2929;          /* Warna latar */
+    border-radius: 5px;           /* Sudut tombol melengkung */
+    font-size: 16px;              /* Ukuran font yang cukup */
+    font-weight: bold;            /* Teks tebal */
+    transition: all 0.3s ease;    /* Transisi untuk efek halus */
+    display: inline-block;        /* Tombol dalam bentuk blok kecil */
+}
+
+/* Hover Effect */
+.logout-link:hover {
+    background: #06D001;          
+    color: #fff;                 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .logout-link {
+        padding: 10px 15px;      
+        font-size: 14px;        
+    }
+}
+
+/* Footer Styling */
+footer {
+    font-size: 13px; /* Ukuran font lebih besar untuk keterbacaan */
+    text-align: center; /* Pusatkan teks */
+    padding: 15px 20px; /* Berikan padding yang lebih besar */
+    color: #ffffff; /* Warna teks putih */
+    margin-top: -45px; /* Menjaga jarak dengan konten sebelumnya */
+}
+
+/* Link dalam Footer */
+footer a {
+    color: #FFEA20; /* Warna link kuning cerah */
+    text-decoration: none; /* Hilangkan garis bawah default */
+    font-weight: bold; /* Tampilkan ketebalan font */
+    transition: color 0.3s ease; /* Animasi perubahan warna link */
+}
+
+footer a:hover {
+    color: #FFD700; /* Perubahan warna pada hover */
+    text-decoration: underline; /* Garis bawah saat hover */
+}
+
+
+
+h6 {
+    font-size: 1.25rem; /* Ukuran font proporsional */
+    font-weight: 600; /* Ketebalan teks */
+    color: #444; /* Warna teks */
+    margin: 70px 20px 10px 20px; /* Tambahkan margin atas untuk memberikan jarak dari header */
+    line-height: 1.4; /* Tinggi baris untuk keterbacaan */
+    border-left: 4px solid #007BFF; /* Garis tepi kiri untuk dekorasi */
+    padding-left: 10px; /* Jarak teks dari garis tepi */
+    transition: color 0.3s, border-color 0.3s; /* Transisi halus untuk hover */
+    transform: translateX(265px); /* Geser grid sedikit ke kiri */
+}
+
+h6:hover {
+    color: #26355D; /* Warna teks berubah saat hover */
+    border-color: #26355D; /* Sinkronisasi warna garis tepi dengan teks */
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(209px, 1fr)); /* Mengurangi lebar minimum kartu */
+    gap: 17px;
+    padding: 15px;
+    max-width: 970px; /* Mengurangi lebar maksimum container */
+    margin: 0 auto;
+    transform: translateX(280px); /* Geser grid sedikit ke kiri */
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px; /* Mengurangi padding dalam kartu */
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    overflow: hidden;
+    transform: scale(0.9); /* Mengurangi ukuran kartu */
+}
+
+.card:hover {
+    transform: scale(1.05) translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    font-size: 1.1rem; /* Mengurangi ukuran font judul */
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.card i { /* Menambahkan jarak antara ikon dan teks */
+    margin-right: 8px; /* Memberikan jarak antara ikon dan teks */
+    vertical-align: middle; /* Menyelaraskan ikon dengan teks */
+}
+
+.card p {
+    font-size: 1rem; /* Mengurangi ukuran font paragraf */
+    font-weight: bold;
+    color: #007BFF;
+    transition: color 0.3s ease;
+}
+
+.card a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.card a:hover {
+    color: #007BFF;
+}
+
+.card:hover h3 {
+    color: #0056b3;
+}
+
+.card:hover p {
+    color: #0056b3;
+}
+
+/* Profile Container */
+.profile-container {
+    width: 100%;
+    max-width: 500px; /* Lebar maksimum */
+    background: #fff;   
+    padding: 20px 30px; /* Tambahkan padding */
+    border: 1px solid #ddd;
+    border-radius: 8px; /* Sudut melengkung */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Bayangan ringan */
+    text-align: left;
+    margin-right:500px;
+    margin-left: 400px;
+    transform: translateY(20px); /* Turunkan sedikit */
+  }
+
+/* Container for the profile picture */
+.profile-picture {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .profile-picture:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  }
+  
+  /* Profile image inside the container */
+  .profile-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+  
+  /* Adding a hover overlay effect */
+  .profile-picture::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 50%;
+  }
+  
+  .profile-picture:hover::after {
+    opacity: 1;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .profile-picture {
+      width: 120px;
+      height: 120px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .profile-picture {
+      width: 100px;
+      height: 100px;
+    }
+  }
+  
+  /* Profile Heading */
+  .profile-container h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  /* Form Styling */
+  .profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Space between form elements */
+  }
+  
+  /* Form Group Styling */
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #495057;
+    margin-bottom: 4px; /* Reduced margin for tighter spacing */
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 8px; /* Reduced padding */
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .form-group input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+  }
+  
+  /* File Input */
+  .form-group input[type="file"] {
+    padding: 4px; /* Reduced padding */
+    font-size: 14px;
+  }
+  
+  /* Button Styling */
+  .btn {
+    width: 100%;
+    padding: 8px; /* Reduced padding */
+    background-color: #007bff;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.02);
+  }
+  
+  /* Optional: Add a subtle shadow for the button */
+  .btn:focus {
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.6);
+  }
+  
+  
+  .container {
+    max-width: 1000px;
+    width: 120%; /* Membuat responsif */
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: 160px; /* Menurunkan posisi */
+    left: 502px; /* Menggeser ke kiri */
+    transform: translate(-20%, 0); /* Penyesuaian kecil untuk pusat */
+}
+
+.header-table {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header-table h2 {
+    margin: 0;
+    color: #333;
+    font-size: 18px;
+}
+
+.header-table p {
+    margin: 5px 0 15px;
+    color: #777;
+    font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between; /* Cari Data di kiri, Tambah Pengguna di kanan */
+    align-items: center; /* Menyelaraskan secara vertikal */
+    margin-bottom: 15px; /* Memberi jarak ke tabel */
+}
+
+.search {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.btn-add {
+    text-decoration: none; /* Hilangkan underline pada tautan */
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-add:hover {
+    background-color: #218838;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.user-table th,
+.user-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.user-table th {
+    background-color: #343a40;
+    color: white;
+}
+
+.user-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.btn-edit,
+.btn-delete {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 0 2px;
+}
+
+.btn-detail {
+    color: #007BFF;
+    text-decoration: none;
+    font-size: 1.2rem;
+    margin-right: 5px;
+    transition: color 0.3s ease;
+}
+
+.btn-detail:hover {
+    color: #0056b3;
+}
+
+.btn-edit {
+    background-color: #ffc107;
+    color: white;
+}
+
+.btn-edit:hover {
+    background-color: #e0a800;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-delete:hover {
+    background-color: #c82333;
+}
+
+.pagination {
+    text-align: right;
+    font-size: 12px;
+    color: #777;
+}
+
+/* Responsif */
+@media screen and (max-width: 768px) {
+    .header-table, .actions {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .btn-add {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .user-table th, .user-table td {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
+
+
+/* Container Styles */
+form {
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+    transform: translateY(100px);
+    margin-right: 500px;
+    margin-left: 55px;
+}
+
+/* Form Elements */
+form label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+form input {
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    background: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+form input:focus {
+    border-color: #007bff;
+    background: #fff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+/* Button Styles */
+form button {
+    display: inline-block;
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #28a745;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #218838;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    form {
+        padding: 15px 20px;
+    }
+
+    form input, 
+    form button {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    form {
+        padding: 10px;
+    }
+
+    form label {
+        font-size: 12px;
+    }
+
+    form input, 
+    form button {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .card {
+        padding: 12px; /* Mengurangi padding untuk layar menengah */
+        transform: scale(0.95); /* Menyesuaikan skala pada layar lebih kecil */
+    }
+
+    .card h3 {
+        font-size: 1rem;
+    }
+
+    .card p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .card {
+        padding: 10px;
+        transform: scale(0.9); /* Membuat kartu lebih kecil di layar kecil */
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px; /* Adjust sidebar width on smaller screens */
+    }
+    .header {
+        height: 50px; /* Increase header height for better visibility */
+    }
+    .cards {
+        grid-template-columns: 1fr; /* Stack cards on smaller screens */
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar {
+        width: 180px; /* Further reduce sidebar width */
+    }
+    .header {
+        height: 60px; /* Further adjustment for header height */
+    }
+    .profile-container {
+        width: 100%; /* Profile container takes full width on mobile */
+    }
+}
+
+/*Code untuk Icon detail*/
+.container-detail {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 550px;
+    transform: translateY(-35px); /* Menambahkan offset ke atas */
+    overflow-x: hidden;
+}
+
+/* Header for the detail section */
+.header-detail {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header-detail h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.header-detail p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Table style for details */
+.detail-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.detail-table th, .detail-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.detail-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    color: #333;
+}
+
+.detail-table td {
+    background-color: #fff;
+    color: #555;
+}
+
+/* Action buttons */
+.action-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.action-buttons .btn-back {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.action-buttons .btn-back:hover {
+    background-color: #0056b3;
+}
+
+/* Kontainer Utama */
+.container-edit {
+    display: flex;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-left: 200px;
+}
+
+/* Header */
+.header-edit {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.title-edit {
+    font-size: 24px;
+    color: #333;
+    margin: 0;
+}
+
+/* Form */
+.form-edit {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.row-edit {
+    display: flex;
+    flex-direction: column;
+}
+
+.label-edit {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.input-edit {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    transition: border-color 0.3s ease;
+}
+
+.input-edit:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Tombol Aksi */
+.actions-edit {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.btn-save-edit,
+.btn-cancel-edit {
+    padding: 10px 20px;
+    font-size: 16px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-save-edit {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-save-edit:hover {
+    background-color: #0056b3;
+}
+
+.btn-cancel-edit {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.btn-cancel-edit:hover {
+    background-color: #f5c6cb;
+    color: #721c24;
+}
+
+/* Media Query untuk Responsif */
+@media (max-width: 768px) {
+    .container-edit {
+        padding: 15px;
+    }
+
+    .btn-save-edit,
+    .btn-cancel-edit {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+}
+
+/* Wrapper untuk tabel */
+.stock-table-wrapper {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-left: 300px;
+}
+
+/* Judul utama */
+.stock-table-wrapper h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-top: -30px;
+    font-size: 20px;
+    padding: -5px;
+}
+
+/* Tabel */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    table-layout: fixed;
+}
+
+/* Header tabel */
+.data-table thead {
+    background-color: #3498db;
+    color: white;
+}
+
+.data-table th {
+    padding: 12px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: bold;
+    border: 1px solid #ddd;
+}
+
+/* Isi tabel */
+.data-table td {
+    padding: 12px;
+    text-align: center;
+    font-size: 0.9rem;
+    border: 1px solid #ddd;
+    word-wrap: break-word; /* Menjaga kata panjang agar tidak keluar dari kolom */
+}
+
+/* Gaya untuk baris ganjil dan genap */
+.data-table tr:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+.data-table tr:hover {
+    background-color: #ecf0f1; /* Efek hover untuk baris */
+}
+
+/* Mengatur responsif tabel */
+@media (max-width: 768px) {
+    .data-table {
+        font-size: 0.8rem;
+    }
+
+    .data-table th, .data-table td {
+        padding: 8px;
+    }
+
+    .data-table thead {
+        font-size: 0.9rem;
+    }
+}
+
+/* Untuk tabel lebih kecil */
+@media (max-width: 480px) {
+    .data-table {
+        font-size: 0.7rem;
+    }
+
+    .stock-table-wrapper {
+        padding: 15px;
+    }
+
+    .data-table th, .data-table td {
+        padding: 6px;
+    }
+
+    .data-table thead {
+        font-size: 0.8rem;
+    }
+}
+
+/*Edit Bagian Kontak*/
+.form-container-kontak{
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    padding: 30px;
+    margin-left: 500px;
+}
+
+.form-container-kontak h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.form-container-kontak label {
+    font-weight: bold;
+    display: block;
+    margin: 15px 0 5px;
+   
+}
+
+.form-container-kontak input,
+.form-container-kontak textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-container-kontak input:focus,
+.form-container-kontak textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+.form-container-kontak button {
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.form-container-kontak button:hover {
+    background-color: #2980b9;
+}
+
+.form-container-kontak .back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #3498db;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.form-container-kontak .back-link:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,192 @@
+/* Reset margin dan padding untuk semua elemen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-image: url('../images/Pasar 16_1.jpg');
+    background-size: cover; /* Memastikan gambar mencakup seluruh layar */
+    background-position: center; /* Memusatkan gambar */
+    background-repeat: no-repeat; /* Menghindari pengulangan gambar */
+    background-attachment: fixed; /* Membuat gambar tetap saat halaman digulir */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+
+/* Container untuk form login */
+.login-container {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 6px 6px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+.login-container:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 10px 10px rgba(0, 0, 0, 0.3);
+    transform: translateY(-5px);
+}
+
+h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 600;
+    position: relative;
+    z-index: 1;
+}
+
+/* Light animation */
+.login-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.1);
+    transform: rotate(45deg);
+    animation: glow 3s infinite linear;
+    z-index: 0;
+}
+
+@keyframes glow {
+    0% {
+        top: -50%;
+        left: -50%;
+    }
+    100% {
+        top: 100%;
+        left: 100%;
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+form label {
+    font-size: 14px;
+    color: #333;
+    text-align: left;
+    font-weight: 600;
+}
+
+form input,
+form select {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #00d1ff;
+    box-shadow: 0 0 10px rgba(0, 209, 255, 0.8), 0 0 5px rgba(0, 209, 255, 0.6);
+    outline: none;
+}
+
+form input[type="password"] {
+    padding-right: 40px;
+}
+
+form input,
+form select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 12px;
+    font-size: 16px;
+    background: linear-gradient(to right, #007bff, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background: linear-gradient(to right, #0056b3, #15F5BA);
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 86, 179, 0.7);
+}
+
+.select-wrapper {
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.eye-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #007bff;
+    transition: color 0.3s;
+}
+
+.eye-icon:hover {
+    color: #0056b3;
+}
+
+.alert {
+    color: red;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+form .select-wrapper {
+    position: relative;
+}
+
+/* Responsiveness */
+@media (max-width: 600px) {
+    .login-container {
+        padding: 20px;
+        max-width: 90%;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    form {
+        gap: 15px;
+    }
+
+    form input,
+    form select {
+        font-size: 14px;
+    }
+
+    button {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
+
